@@ -56,8 +56,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Construir imagen Docker local
-        run: docker build -t flask-app-local:latest .
-             docker images flask-app-local:latest
+        run: |
+          docker build -t flask-app-local:latest .
+          docker images flask-app-local:latest
 
       - name: Desplegar contenedor y verificar respuesta HTTP
         run: |
