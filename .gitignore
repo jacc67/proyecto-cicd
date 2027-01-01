@@ -1,5 +1,26 @@
-﻿.venv/
+﻿# Entorno y caché de Python
+.venv/
 __pycache__/
 .pytest_cache/
-.vscode/
 *.pyc
+
+# Editor
+.vscode/
+
+# Variables de entorno y secretos (Crítico)
+.env
+.env.*
+!.env.example
+
+# Credenciales y certificados de AWS / SSH
+.aws/
+*.pem
+*.key
+*.ppk
+credentials.csv
+
+# Herramientas de despliegue (por si usas Terraform, SAM o Serverless en el curso)
+.terraform/
+*.tfstate
+*.tfstate.*
+.aws-sam/
